@@ -1,0 +1,46 @@
+[
+  {
+    "id": "2027-01-01-NOW",
+    "ticker": "NOW",
+    "name": "ServiceNow",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-01T06:04:00+02:00",
+    "price_at_publication": 81.63,
+    "fair_value": 107.62,
+    "method": "29.0x adj. EV / 2027E FCF after SBC",
+    "gap_pct": 31.8,
+    "confidence": "medium",
+    "horizon": "Valuation reset",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [],
+    "holdings_disclosure": "unverified",
+    "files": {
+      "en": "reviews/2027-01-01-NOW.md"
+    }
+  },
+  {
+    "id": "2026-12-31-INTU",
+    "ticker": "INTU",
+    "name": "Intuit",
+    "exchange": "NASDAQ",
+    "currency": "USD",
+    "published_at": "2026-12-31T20:27:00+02:00",
+    "price_at_publication": 272.82,
+    "fair_value": 379.5,
+    "method": "16.5x FY2027 adj. EPS incl. SBC",
+    "gap_pct": 39.1,
+    "confidence": "medium-high",
+    "horizon": "Valuation reset, quarters to one year",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [],
+    "holdings_disclosure": "unverified",
+    "files": {
+      "en": "reviews/2026-12-31-INTU.md"
+    }
+  }
+]
