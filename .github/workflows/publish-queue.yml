@@ -1,0 +1,39 @@
+name: publish-queue
+# Reads the "The Gap - publish queue" Google Sheet and writes index.json + reviews/<id>.md.
+# Built-in GITHUB_TOKEN only (contents: write); no other secrets. The sheet id is the repository variable
+# GAP_SHEET_ID (optionally GAP_SHEET_GID, default 0). Last row per id wins; invalid rows are logged and skipped;
+# a run that finds the repo already matching makes no commit.
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-queue
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: validate the rules
+        run: node tests/idea-rules.test.mjs
+      - name: read the queue and write
+        env:
+          GAP_SHEET_ID: ${{ vars.GAP_SHEET_ID }}
+          GAP_SHEET_GID: ${{ vars.GAP_SHEET_GID }}
+          COMMIT_MSG_FILE: /tmp/gap-commit-msg.txt
+        run: node scripts/publish-queue.mjs
+      - name: commit
+        run: |
+          if [ -z "$(git status --porcelain -- index.json reviews)" ]; then
+            echo "publish-queue: the repository already matches the queue, no commit"
+            exit 0
+          fi
+          git config user.name 'savage-tracker-bot'
+          git config user.email 'savage-tracker-bot@users.noreply.github.com'
+          git add index.json reviews
+          git commit -F /tmp/gap-commit-msg.txt
+          git push
