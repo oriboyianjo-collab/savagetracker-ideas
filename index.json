@@ -1,5 +1,57 @@
 [
   {
+    "id": "2027-01-01-ONON",
+    "ticker": "ONON",
+    "name": "On Holding AG",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-01T21:16:00+02:00",
+    "price_at_publication": 27.93,
+    "fair_value": 35.5,
+    "fair_value_low": 34,
+    "fair_value_high": 37,
+    "method": "22x FY27E IFRS EPS (after stock comp)",
+    "gap_pct": 27.1,
+    "confidence": "medium",
+    "horizon": "12-24 months",
+    "thesis": "On Holding's 45% drop prices in slow growth while 66% gross margins and net cash endure.",
+    "catalyst": "Q4 2026 earnings and initial FY2027 guidance",
+    "catalyst_date": "2027-03-02",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$9.39B"
+      },
+      {
+        "label": "Revenue growth",
+        "value": "+16.7%"
+      },
+      {
+        "label": "Operating margin",
+        "value": "13.8%"
+      },
+      {
+        "label": "Free cash flow",
+        "value": "$476M"
+      },
+      {
+        "label": "Net cash",
+        "value": "$698M"
+      },
+      {
+        "label": "Current valuation",
+        "value": "14.9x P/E"
+      }
+    ],
+    "holdings_disclosure": "not_disclosed",
+    "files": {
+      "en": "reviews/2027-01-01-ONON.md"
+    }
+  },
+  {
     "id": "2027-01-01-PODD",
     "ticker": "PODD",
     "name": "Insulet Corporation",
