@@ -5,7 +5,9 @@ name: publish-queue
 # a run that finds the repo already matching makes no commit.
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    # every 5 minutes: the shortest interval GitHub allows. GitHub's scheduler is best effort and can
+    # delay or drop a fire, so a short interval is what makes a missed slot recover quickly.
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
