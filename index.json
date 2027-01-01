@@ -1,5 +1,52 @@
 [
   {
+    "id": "2027-01-01-DECK",
+    "ticker": "DECK",
+    "name": "Deckers Outdoor Corporation",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-01T10:25:00+02:00",
+    "price_at_publication": 72.54,
+    "fair_value": 95.68,
+    "method": "13.0x ex-refund FY27E GAAP diluted EPS ($7.36)",
+    "gap_pct": 31.9,
+    "confidence": "medium",
+    "horizon": "Valuation & Sentiment Reset (Quarters to 1 Year)",
+    "status": "active",
+    "status_note": "Initial publication following 40.7% drawdown from 52-week high; trading at 9.86x core ex-refund FY27E GAAP EPS and 7.43x adjusted EV to core EBIT with zero financial debt and a $4.4B share repurchase authorization.",
+    "status_date": "2027-01-01",
+    "key_numbers": [
+      {
+        "label": "Price (31-12-2026)",
+        "value": "$72.54"
+      },
+      {
+        "label": "Fair Value",
+        "value": "$95.68 (+31.9%)"
+      },
+      {
+        "label": "Adjusted EV / Core EBIT",
+        "value": "7.43x"
+      },
+      {
+        "label": "Core FY27E GAAP EPS",
+        "value": "$7.36 (9.86x)"
+      },
+      {
+        "label": "Net Cash (Ex-Leases)",
+        "value": "$0.67B ($0 debt)"
+      },
+      {
+        "label": "Repurchase Auth.",
+        "value": "$4.4B (~45% mkt cap)"
+      }
+    ],
+    "holdings_disclosure": "unverified",
+    "files": {
+      "en": "reviews/2027-01-01-DECK.md"
+    }
+  },
+  {
     "id": "2027-01-01-UBER",
     "ticker": "UBER",
     "name": "Uber Technologies",
