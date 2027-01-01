@@ -116,7 +116,7 @@
       },
       {
         "label": "Fair Value",
-        "value": "$142.38"
+        "value": "$142.38 (+33.7%)"
       },
       {
         "label": "FY26E FCF",
@@ -163,7 +163,7 @@
       },
       {
         "label": "Fair Value",
-        "value": "$88.71"
+        "value": "$88.71 (+27.2%)"
       },
       {
         "label": "FY26E Revenue",
@@ -195,13 +195,13 @@
     "currency": "USD",
     "published_at": "2027-01-01T12:15:00+02:00",
     "price_at_publication": 39.7,
-    "fair_value": 52.55,
-    "method": "15.5x FY2026E Adjusted Diluted EPS ($3.39 / DKK 24.00)",
-    "gap_pct": 32.4,
+    "fair_value": 47.46,
+    "method": "14.0x FY26E Adj. diluted EPS",
+    "gap_pct": 19.5,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Confidence calibrated from high to medium given -2% to +2% FY2026 CER outlook and GLP-1 pricing headwinds; monitoring February 2027 FY2026 earnings and Glemway U.S. launch.",
+    "status_note": "Active. Re-tested multiple to 5-yr floor (14.0x FY26E Adj. EPS = $47.46, +19.5% gap vs $39.70) reflecting -2% to +2% FY26 CER outlook and competitive GLP-1 pressure; confidence calibrated to medium.",
     "status_date": "2027-01-01",
     "key_numbers": [
       {
@@ -242,13 +242,13 @@
     "currency": "USD",
     "published_at": "2027-01-01T11:10:00+02:00",
     "price_at_publication": 82.14,
-    "fair_value": 107.1,
-    "method": "17.0x FY2026E Adjusted Diluted EPS ($6.30)",
-    "gap_pct": 30.4,
+    "fair_value": 119.7,
+    "method": "19.0x FY26E Adj. diluted EPS",
+    "gap_pct": 45.7,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Initial publication following Q3 2026 EPS beat, raised FY2026 Adjusted EPS guidance ($6.25-$6.35), and Q1 2027 dividend increase.",
+    "status_note": "Active. Re-tested multiple against 5-yr median (30.91x) to 19.0x FY26E Adj. EPS ($119.70, +45.7% gap vs $82.14); monitoring Librela/Simparica growth and FY27 guidance.",
     "status_date": "2027-01-01",
     "key_numbers": [
       {
