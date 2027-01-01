@@ -169,3 +169,31 @@ spacing; there is no way to force a line break inside a paragraph.
    delete the review. The track record depends on the invalidated ones staying visible.
 6. Commit to `main`. GitHub Pages publishes within a minute; the app picks the new file up on the next open of
    the section (it does not cache the index for more than five minutes).
+
+---
+
+## 6. Publish queue (the Google Sheet)
+
+`.github/workflows/publish-queue.yml` runs every 15 minutes and turns the "The Gap - publish queue" sheet into
+`index.json` and `reviews/<id>.md`. Nothing is ever written by hand for a queued review, and nothing else in the
+repository is touched.
+
+Sheet columns, all text:
+
+| Column | Meaning |
+| --- | --- |
+| `id` | The review id, `YYYY-MM-DD-TICKER`. The last row for an id wins. |
+| `type` | `new` writes the review file and adds or replaces the entry; `status` changes only `status`, `status_note`, `status_date` of an entry that already exists. |
+| `entry_json` | The whole index object for the review, exactly as in §2. |
+| `review_md` | The review text (§3). Empty for a `status` row. |
+
+A row is rejected (logged in the run, skipped) when: `entry_json` does not parse or fails the §2 schema; the row
+`id` is not the entry `id`; `files.en` is not `reviews/<id>.md`; a `new` row has no `review_md`; the review has no
+`## Sources` section; or the text carries Hebrew letters or any of the words buy, sell, accumulate, entry price,
+price target (whole words, case-insensitive); or the text carries a position phrase: go long, going long, go short,
+going short, long position, short position, take a long, take a short, short sell, short-sell, short selling,
+sell short, selling short (whole words, case-insensitive, space or hyphen inside a phrase). A bare "long" or
+"short" is allowed as ordinary prose ("as long as", "short interest", "short-term"); the phrases above are not.
+Write the English review with those words and phrases avoided.
+
+A run that finds the repository already matching makes no commit. The commit subject is `idea: <TICKER> <date>`.
