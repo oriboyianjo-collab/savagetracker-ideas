@@ -1,5 +1,52 @@
 [
   {
+    "id": "2027-01-01-UBER",
+    "ticker": "UBER",
+    "name": "Uber Technologies",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-01T09:50:00+02:00",
+    "price_at_publication": 58.37,
+    "fair_value": 76.1,
+    "method": "20.0x Adj. EV / FY26E FCF less SBC ($8.25B)",
+    "gap_pct": 30.4,
+    "confidence": "medium",
+    "horizon": "Valuation reset, quarters to one year",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap (FD)",
+        "value": "$119.7B"
+      },
+      {
+        "label": "FY26E FCF - SBC",
+        "value": "$8.25B"
+      },
+      {
+        "label": "Q3 gross bookings",
+        "value": "$59.8B (+20% CC)"
+      },
+      {
+        "label": "Q3 Non-GAAP EBIT",
+        "value": "$2.30B (+38% YoY)"
+      },
+      {
+        "label": "FY26E Non-GAAP EPS",
+        "value": "$3.37 (incl. SBC)"
+      },
+      {
+        "label": "Net debt & leases",
+        "value": "$7.67B"
+      }
+    ],
+    "holdings_disclosure": "unverified",
+    "files": {
+      "en": "reviews/2027-01-01-UBER.md"
+    }
+  },
+  {
     "id": "2027-01-01-CRM",
     "ticker": "CRM",
     "name": "Salesforce",
@@ -56,7 +103,7 @@
     "price_at_publication": 104.87,
     "fair_value": 139.5,
     "method": "24.0x 2027E NOPAT after SBC + net cash",
-    "gap_pct": 33.0,
+    "gap_pct": 33,
     "confidence": "medium",
     "horizon": "Valuation reset, quarters to one year",
     "status": "active",
@@ -244,7 +291,7 @@
     "price_at_publication": 202.55,
     "fair_value": 277.55,
     "method": "13.0x FY2027E GAAP diluted EPS",
-    "gap_pct": 37.0,
+    "gap_pct": 37,
     "confidence": "medium",
     "horizon": "Valuation reset, quarters to one year",
     "status": "active",
@@ -383,7 +430,7 @@
     "currency": "USD",
     "published_at": "2026-12-31T00:00:00+02:00",
     "price_at_publication": 66.15,
-    "fair_value": 108.0,
+    "fair_value": 108,
     "method": "12.7x EV / FY26E adj. FCF + net cash",
     "gap_pct": 63.3,
     "confidence": "medium",
@@ -430,7 +477,7 @@
     "currency": "USD",
     "published_at": "2026-12-30T00:00:00+02:00",
     "price_at_publication": 45.27,
-    "fair_value": 65.0,
+    "fair_value": 65,
     "method": "9.2x FY27E Core EPS (8.0x FY28E)",
     "gap_pct": 43.6,
     "confidence": "high",
@@ -477,7 +524,7 @@
     "currency": "USD",
     "published_at": "2026-12-30T00:00:00+02:00",
     "price_at_publication": 36.69,
-    "fair_value": 50.0,
+    "fair_value": 50,
     "method": "12.0x FY2026 diluted EPS",
     "gap_pct": 36.3,
     "confidence": "high",
@@ -524,7 +571,7 @@
     "currency": "USD",
     "published_at": "2026-12-30T00:00:00+02:00",
     "price_at_publication": 86.58,
-    "fair_value": 140.0,
+    "fair_value": 140,
     "method": "12.5x FY26E adj. EPS (excl. Actimize)",
     "gap_pct": 61.7,
     "confidence": "medium",
@@ -618,7 +665,7 @@
     "currency": "USD",
     "published_at": "2026-12-30T00:00:00+02:00",
     "price_at_publication": 172.72,
-    "fair_value": 225.0,
+    "fair_value": 225,
     "method": "19.8x FY26 adj. EPS (17.0x GAAP)",
     "gap_pct": 30.3,
     "confidence": "medium",
@@ -665,7 +712,7 @@
     "currency": "USD",
     "published_at": "2026-12-30T00:00:00+02:00",
     "price_at_publication": 48.22,
-    "fair_value": 64.0,
+    "fair_value": 64,
     "method": "5.2x peak unencumbered Jemperli royalties",
     "gap_pct": 32.7,
     "confidence": "medium",
