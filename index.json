@@ -55,37 +55,37 @@
     "published_at": "2027-01-01T17:38:00+02:00",
     "price_at_publication": 145.33,
     "fair_value": 191.48,
-    "method": "18.5x FY26E Adj. diluted EPS (SBC deducted)",
+    "method": "18.5x FY26E adjusted earnings (after stock comp)",
     "gap_pct": 31.8,
     "confidence": "medium-high",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Reverted to originally published $191.48 fair value (18.5x FY26E Adj. EPS, +31.8% gap vs $145.33) anchored to same-basis 5-yr Forward P/E median (20.80x); SBC confirmed deducted per Form 8-K Ex. 99.1.",
-    "status_date": "2027-01-01",
+    "status_note": "",
+    "status_date": "",
     "key_numbers": [
       {
-        "label": "Price at Publication",
-        "value": "$145.33"
+        "label": "Market cap",
+        "value": "$109.4B"
       },
       {
-        "label": "Fair Value",
-        "value": "$191.48 (+31.8%)"
+        "label": "Revenue growth",
+        "value": "+9.0%"
       },
       {
-        "label": "FY26E Adjusted EPS",
-        "value": "$10.35 (14.0x, SBC-burdened)"
+        "label": "Operating margin",
+        "value": "47.0%"
       },
       {
-        "label": "9M 2026 Free Cash Flow",
-        "value": "$7.82B (34.5% margin)"
+        "label": "Free cash flow",
+        "value": "$7.82B"
       },
       {
-        "label": "9M 2026 Share Repurchases",
-        "value": "$9.90B (-7.5% shares YoY)"
+        "label": "Net debt",
+        "value": "$4.25B"
       },
       {
-        "label": "Net Debt",
-        "value": "$4.25B (~0.4x EBITDA)"
+        "label": "Current valuation",
+        "value": "14.0x P/E"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -102,37 +102,37 @@
     "published_at": "2027-01-01T16:45:00+02:00",
     "price_at_publication": 218.45,
     "fair_value": 276.66,
-    "method": "30.0x EV/FY27E FCF ex-SBC",
+    "method": "30.0x FY27E free cash flow (after stock comp)",
     "gap_pct": 26.6,
     "confidence": "medium-high",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Initial publication. Q3 FY27 revenue rose 17% YoY to $2.16B with 39% non-GAAP operating margin and raised FY27 guidance, yet shares sit 26.4% below the 52-week high at 17.2x FY27E non-GAAP EPS and 24.0x EV/FY27E FCF ex-SBC.",
-    "status_date": "2027-01-01",
+    "status_note": "",
+    "status_date": "",
     "key_numbers": [
       {
-        "label": "Price at Publication",
-        "value": "$218.45"
+        "label": "Market cap",
+        "value": "$45.9B"
       },
       {
-        "label": "Fair Value",
-        "value": "$276.66 (+26.6%)"
+        "label": "Revenue growth",
+        "value": "+17%"
       },
       {
-        "label": "FY27E Revenue Guidance",
-        "value": "$8.36B–$8.38B"
+        "label": "Operating margin",
+        "value": "39.3%"
       },
       {
-        "label": "FY27E FCF ex-SBC",
-        "value": "$2.03B ($9.66/sh)"
+        "label": "Free cash flow",
+        "value": "$2.74B"
       },
       {
-        "label": "FY27E Non-GAAP EPS",
-        "value": "$12.70–$12.76 (17.2x)"
+        "label": "Net debt",
+        "value": "$2.76B"
       },
       {
-        "label": "Net Debt",
-        "value": "$2.76B (<0.9x EBITDA)"
+        "label": "Current valuation",
+        "value": "24.0x FCF"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -566,18 +566,18 @@
   {
     "id": "2027-01-01-IT",
     "ticker": "IT",
-    "name": "Gartner",
+    "name": "Gartner, Inc.",
     "exchange": "NYSE",
     "currency": "USD",
     "published_at": "2027-01-01T06:15:00+02:00",
     "price_at_publication": 175.83,
     "fair_value": 236.18,
-    "method": "14.0x FY26E FCF after SBC",
+    "method": "14.0x FY26E free cash flow (after stock comp)",
     "gap_pct": 34.3,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. 52-week range corrected ($124.25-$252.63); reverted to originally published $236.18 fair value (14.0x FY26E FCF after SBC, +34.3% gap) anchored to same-basis 5-yr P/FCF median (26.74x).",
+    "status_note": "",
     "status_date": "",
     "key_numbers": [
       {
@@ -585,24 +585,24 @@
         "value": "$11.1B"
       },
       {
-        "label": "Total Contract Value",
-        "value": "$5.34B (+2.5%)"
+        "label": "Revenue growth",
+        "value": "+2.6%"
       },
       {
-        "label": "Insights gross margin",
-        "value": "77.6%"
+        "label": "Operating margin",
+        "value": "18.7%"
       },
       {
-        "label": "FY26E FCF guide",
-        "value": ">=$1.235B"
+        "label": "Free cash flow",
+        "value": "$1.24B"
       },
       {
-        "label": "Net debt (principal)",
+        "label": "Net debt",
         "value": "$1.37B"
       },
       {
-        "label": "9M26 repurchases",
-        "value": "$1.22B"
+        "label": "Current valuation",
+        "value": "10.4x FCF"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -660,18 +660,18 @@
   {
     "id": "2026-12-31-ADBE",
     "ticker": "ADBE",
-    "name": "Adobe",
+    "name": "Adobe Inc.",
     "exchange": "NASDAQ",
     "currency": "USD",
     "published_at": "2026-12-31T22:44:00+02:00",
     "price_at_publication": 202.2,
     "fair_value": 277.55,
-    "method": "13.0x FY27E GAAP diluted EPS",
+    "method": "13.0x FY27E GAAP earnings (after stock comp)",
     "gap_pct": 37.3,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Reverted to originally published $277.55 fair value (13.0x FY27E GAAP EPS, +37.3% gap vs $202.20 close) anchored to StockAnalysis 5-yr GAAP/Forward P/E benchmarks; monitoring AI ARR monetization.",
+    "status_note": "",
     "status_date": "",
     "key_numbers": [
       {
@@ -679,24 +679,24 @@
         "value": "$78.7B"
       },
       {
-        "label": "FY27E GAAP P/E",
-        "value": "9.5x"
+        "label": "Revenue growth",
+        "value": "+12.1%"
       },
       {
-        "label": "FY26 revenue",
-        "value": "$26.64B (+12%)"
-      },
-      {
-        "label": "FY26 OCF",
-        "value": "$10.45B"
-      },
-      {
-        "label": "FY26 GAAP op. margin",
+        "label": "Operating margin",
         "value": "35.4%"
+      },
+      {
+        "label": "Free cash flow",
+        "value": "$10.5B"
       },
       {
         "label": "Net debt",
         "value": "$145M"
+      },
+      {
+        "label": "Current valuation",
+        "value": "9.5x P/E"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -707,18 +707,18 @@
   {
     "id": "2026-12-31-INTU",
     "ticker": "INTU",
-    "name": "Intuit",
+    "name": "Intuit Inc.",
     "exchange": "NASDAQ",
     "currency": "USD",
     "published_at": "2026-12-31T20:27:00+02:00",
     "price_at_publication": 274.99,
     "fair_value": 379.5,
-    "method": "16.5x FY27E non-GAAP EPS (SBC deducted)",
+    "method": "16.5x FY27E adjusted earnings (after stock comp)",
     "gap_pct": 38,
     "confidence": "medium-high",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Reverted to originally published $379.50 fair value (16.5x FY27E SBC-deducted EPS, +38.0% gap vs $274.99) anchored to same-basis 5-yr Forward P/E median (33.51x); monitoring Q2/Q3 FY27 tax season.",
+    "status_note": "",
     "status_date": "",
     "key_numbers": [
       {
@@ -726,24 +726,24 @@
         "value": "$72.6B"
       },
       {
-        "label": "FY27E adj. P/E",
-        "value": "12.0x"
+        "label": "Revenue growth",
+        "value": "+12.0%"
       },
       {
-        "label": "FY27E GAAP P/E",
-        "value": "13.6x"
+        "label": "Operating margin",
+        "value": "19.9%"
       },
       {
-        "label": "TTM FCF yield",
-        "value": "12.5%"
-      },
-      {
-        "label": "Dividend yield",
-        "value": "2.0%"
+        "label": "Free cash flow",
+        "value": "$9.05B"
       },
       {
         "label": "Net debt",
-        "value": "$1.6B"
+        "value": "$1.60B"
+      },
+      {
+        "label": "Current valuation",
+        "value": "12.0x P/E"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -754,18 +754,18 @@
   {
     "id": "2026-12-31-PATH",
     "ticker": "PATH",
-    "name": "UiPath",
+    "name": "UiPath, Inc.",
     "exchange": "NYSE",
     "currency": "USD",
     "published_at": "2026-12-31T17:30:00+02:00",
     "price_at_publication": 9.05,
     "fair_value": 11.37,
-    "method": "18.0x EV / FY27E SBC-burdened op. income + cash",
+    "method": "18.0x FY27E operating income (after stock comp)",
     "gap_pct": 25.6,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Switched base case to SBC-burdened operating income (18.0x EV/SBC-burdened EBIT + cash = $11.37, +25.6% gap vs $9.05 close); monitoring FY27 ARR growth and GAAP profitability.",
+    "status_note": "",
     "status_date": "",
     "key_numbers": [
       {
@@ -773,24 +773,24 @@
         "value": "$4.80B"
       },
       {
-        "label": "Q3 FY27 ARR",
-        "value": "$2.00B (+12%)"
+        "label": "Revenue growth",
+        "value": "+12.2%"
       },
       {
-        "label": "FY27E adj. op. inc.",
-        "value": "$469.4M (ex-SBC)"
+        "label": "Operating margin",
+        "value": "17.3%"
       },
       {
-        "label": "FY27E SBC-burdened op.",
-        "value": "~$268M"
+        "label": "Free cash flow",
+        "value": "$208M"
       },
       {
-        "label": "Cash & securities",
-        "value": "$1.41B ($0 debt)"
+        "label": "Net cash",
+        "value": "$1.41B"
       },
       {
-        "label": "DBNRR",
-        "value": "108%"
+        "label": "Current valuation",
+        "value": "13.4x EBIT"
       }
     ],
     "holdings_disclosure": "unverified",
