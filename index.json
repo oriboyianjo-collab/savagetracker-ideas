@@ -1,5 +1,52 @@
 [
   {
+    "id": "2027-01-01-ADSK",
+    "ticker": "ADSK",
+    "name": "Autodesk, Inc.",
+    "exchange": "NASDAQ",
+    "currency": "USD",
+    "published_at": "2027-01-01T16:45:00+02:00",
+    "price_at_publication": 218.45,
+    "fair_value": 276.66,
+    "method": "30.0x EV/FY27E FCF ex-SBC",
+    "gap_pct": 26.6,
+    "confidence": "medium-high",
+    "horizon": "Quarters to 1 year",
+    "status": "active",
+    "status_note": "Initial publication. Q3 FY27 revenue rose 17% YoY to $2.16B with 39% non-GAAP operating margin and raised FY27 guidance, yet shares sit 26.4% below the 52-week high at 17.2x FY27E non-GAAP EPS and 24.0x EV/FY27E FCF ex-SBC.",
+    "status_date": "2027-01-01",
+    "key_numbers": [
+      {
+        "label": "Price at Publication",
+        "value": "$218.45"
+      },
+      {
+        "label": "Fair Value",
+        "value": "$276.66 (+26.6%)"
+      },
+      {
+        "label": "FY27E Revenue Guidance",
+        "value": "$8.36B–$8.38B"
+      },
+      {
+        "label": "FY27E FCF ex-SBC",
+        "value": "$2.03B ($9.66/sh)"
+      },
+      {
+        "label": "FY27E Non-GAAP EPS",
+        "value": "$12.70–$12.76 (17.2x)"
+      },
+      {
+        "label": "Net Debt",
+        "value": "$2.76B (<0.9x EBITDA)"
+      }
+    ],
+    "holdings_disclosure": "unverified",
+    "files": {
+      "en": "reviews/2027-01-01-ADSK.md"
+    }
+  },
+  {
     "id": "2027-01-01-GDDY",
     "ticker": "GDDY",
     "name": "GoDaddy Inc.",
