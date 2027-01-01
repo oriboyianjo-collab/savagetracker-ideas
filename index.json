@@ -7,13 +7,13 @@
     "currency": "USD",
     "published_at": "2027-01-01T17:38:00+02:00",
     "price_at_publication": 145.33,
-    "fair_value": 217.35,
-    "method": "21.0x FY26E Adj. diluted EPS (SBC deducted)",
-    "gap_pct": 49.6,
+    "fair_value": 191.48,
+    "method": "18.5x FY26E Adj. diluted EPS (SBC deducted)",
+    "gap_pct": 31.8,
     "confidence": "medium-high",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Re-tested multiple against 5-yr median (28.86x) to 21.0x FY26E SBC-deducted EPS ($217.35, +49.6% gap vs $145.33); monitoring Q4 2026 room nights and margin progression.",
+    "status_note": "Active. Reverted to originally published $191.48 fair value (18.5x FY26E Adj. EPS, +31.8% gap vs $145.33) anchored to same-basis 5-yr Forward P/E median (20.80x); SBC confirmed deducted per Form 8-K Ex. 99.1.",
     "status_date": "2027-01-01",
     "key_numbers": [
       {
@@ -22,7 +22,7 @@
       },
       {
         "label": "Fair Value",
-        "value": "$217.35 (+49.6%)"
+        "value": "$191.48 (+31.8%)"
       },
       {
         "label": "FY26E Adjusted EPS",
@@ -477,13 +477,13 @@
     "currency": "USD",
     "published_at": "2027-01-01T06:04:00+02:00",
     "price_at_publication": 81.63,
-    "fair_value": 119.05,
-    "method": "32.0x adj. EV / FY27E FCF after SBC",
-    "gap_pct": 45.8,
+    "fair_value": 107.62,
+    "method": "29.0x adj. EV / FY27E FCF after SBC",
+    "gap_pct": 31.8,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active — awaiting Q4 2026 results (late Jan 2027) for cRPO growth stability and Armis/Veza integration cadence.",
+    "status_note": "Active. Reverted to originally published $107.62 fair value (29.0x adj. EV/FY27E FCF after SBC, +31.8% gap vs $81.63) anchored to same-basis 5-yr EV/FCF median (51.69x); monitoring Q4 2026 cRPO and M&A integration.",
     "status_date": "",
     "key_numbers": [
       {
@@ -524,13 +524,13 @@
     "currency": "USD",
     "published_at": "2027-01-01T06:15:00+02:00",
     "price_at_publication": 175.83,
-    "fair_value": 261.49,
-    "method": "15.5x FY26E FCF after SBC",
-    "gap_pct": 48.7,
+    "fair_value": 236.18,
+    "method": "14.0x FY26E FCF after SBC",
+    "gap_pct": 34.3,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. 52-week range corrected to $124.25-$252.63 (-30.4% from high); re-tested multiple against sourced peer benchmarks to 15.5x FCF after SBC ($261.49, +48.7% gap). Monitoring Q4 2026 contract value.",
+    "status_note": "Active. 52-week range corrected ($124.25-$252.63); reverted to originally published $236.18 fair value (14.0x FY26E FCF after SBC, +34.3% gap) anchored to same-basis 5-yr P/FCF median (26.74x).",
     "status_date": "",
     "key_numbers": [
       {
@@ -618,13 +618,13 @@
     "currency": "USD",
     "published_at": "2026-12-31T22:44:00+02:00",
     "price_at_publication": 202.2,
-    "fair_value": 298.9,
-    "method": "14.0x FY27E GAAP diluted EPS",
-    "gap_pct": 47.8,
+    "fair_value": 277.55,
+    "method": "13.0x FY27E GAAP diluted EPS",
+    "gap_pct": 37.3,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Official 31-12-2026 close ($202.20); re-tested multiple against 5-yr/peer benchmarks to 14.0x FY27E GAAP EPS ($298.90, +47.8% gap). Monitoring AI ARR monetization and Firefly adoption.",
+    "status_note": "Active. Reverted to originally published $277.55 fair value (13.0x FY27E GAAP EPS, +37.3% gap vs $202.20 close) anchored to StockAnalysis 5-yr GAAP/Forward P/E benchmarks; monitoring AI ARR monetization.",
     "status_date": "",
     "key_numbers": [
       {
@@ -665,13 +665,13 @@
     "currency": "USD",
     "published_at": "2026-12-31T20:27:00+02:00",
     "price_at_publication": 274.99,
-    "fair_value": 425.5,
-    "method": "18.5x FY27E non-GAAP EPS (SBC deducted)",
-    "gap_pct": 54.7,
+    "fair_value": 379.5,
+    "method": "16.5x FY27E non-GAAP EPS (SBC deducted)",
+    "gap_pct": 38,
     "confidence": "medium-high",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Official 31-12-2026 close ($274.99); re-tested multiple against 5-yr/peer benchmarks to 18.5x FY27E SBC-deducted EPS ($425.50, +54.7% gap). Monitoring Q2/Q3 FY27 tax season execution.",
+    "status_note": "Active. Reverted to originally published $379.50 fair value (16.5x FY27E SBC-deducted EPS, +38.0% gap vs $274.99) anchored to same-basis 5-yr Forward P/E median (33.51x); monitoring Q2/Q3 FY27 tax season.",
     "status_date": "",
     "key_numbers": [
       {
