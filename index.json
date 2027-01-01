@@ -522,15 +522,15 @@
     "name": "Gartner",
     "exchange": "NYSE",
     "currency": "USD",
-    "published_at": "2027-01-01T00:00:00+02:00",
+    "published_at": "2027-01-01T06:15:00+02:00",
     "price_at_publication": 175.83,
     "fair_value": 236.18,
     "method": "14.0x FY2026E FCF after SBC",
     "gap_pct": 34.3,
     "confidence": "medium",
-    "horizon": "Valuation reset, quarters to one year",
+    "horizon": "6-12 months",
     "status": "active",
-    "status_note": "",
+    "status_note": "Active. 52-week range corrected to $124.25-$252.63 (-30.4% from high); monitoring Q4 2026 Form 10-K and FY2027 outlook in February 2027.",
     "status_date": "",
     "key_numbers": [
       {
@@ -617,19 +617,19 @@
     "exchange": "NASDAQ",
     "currency": "USD",
     "published_at": "2026-12-31T22:44:00+02:00",
-    "price_at_publication": 202.55,
+    "price_at_publication": 202.2,
     "fair_value": 277.55,
     "method": "13.0x FY2027E GAAP diluted EPS",
-    "gap_pct": 37,
+    "gap_pct": 37.3,
     "confidence": "medium",
-    "horizon": "Valuation reset, quarters to one year",
+    "horizon": "6-12 months",
     "status": "active",
-    "status_note": "",
+    "status_note": "Active. Publication price updated to official 31-12-2026 close ($202.20, +37.3% gap); monitoring FY2026 Form 10-K in January 2027 and Q1 FY2027 results in March 2027.",
     "status_date": "",
     "key_numbers": [
       {
         "label": "Market cap",
-        "value": "$78.8B"
+        "value": "$78.7B"
       },
       {
         "label": "FY27E GAAP P/E",
@@ -664,31 +664,31 @@
     "exchange": "NASDAQ",
     "currency": "USD",
     "published_at": "2026-12-31T20:27:00+02:00",
-    "price_at_publication": 272.82,
+    "price_at_publication": 274.99,
     "fair_value": 379.5,
     "method": "16.5x FY2027 adj. EPS incl. SBC",
-    "gap_pct": 39.1,
+    "gap_pct": 38,
     "confidence": "medium-high",
-    "horizon": "Valuation reset, quarters to one year",
+    "horizon": "6-12 months",
     "status": "active",
-    "status_note": "",
+    "status_note": "Active. Publication price updated to official 31-12-2026 close ($274.99, +38.0% gap) with revised bear case (-24.6%); monitoring Mailchimp divestiture closing and U.S. tax season.",
     "status_date": "",
     "key_numbers": [
       {
         "label": "Market cap",
-        "value": "$72.0B"
+        "value": "$72.6B"
       },
       {
         "label": "FY27E adj. P/E",
-        "value": "11.9x"
+        "value": "12.0x"
       },
       {
         "label": "FY27E GAAP P/E",
-        "value": "13.5x"
+        "value": "13.6x"
       },
       {
         "label": "TTM FCF yield",
-        "value": "12.6%"
+        "value": "12.5%"
       },
       {
         "label": "Dividend yield",
