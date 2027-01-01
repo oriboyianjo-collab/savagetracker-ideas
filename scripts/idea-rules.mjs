@@ -93,6 +93,21 @@ export function cleanEntry(o) {
   if (!STATUS.includes(str(o.status))) return { error: 'status must be one of ' + STATUS.join('/') };
   if (!HOLDINGS.includes(str(o.holdings_disclosure))) return { error: 'holdings_disclosure must be one of ' + HOLDINGS.join('/') };
   if (!isFinite(Date.parse(str(o.published_at)))) return { error: 'published_at must be an ISO date' };
+  /* v523: optional fields. All of them are optional; when present they must be well formed, because the app
+     prints them verbatim. Nothing here is required yet. */
+  const hasLow = o.fair_value_low != null && str(o.fair_value_low) !== '';
+  const hasHigh = o.fair_value_high != null && str(o.fair_value_high) !== '';
+  if (hasLow !== hasHigh) return { error: 'fair_value_low and fair_value_high must come together' };
+  if (hasLow) {
+    if (!(isNum(o.fair_value_low) && o.fair_value_low > 0)) return { error: 'fair_value_low must be a number above 0' };
+    if (!(isNum(o.fair_value_high) && o.fair_value_high > 0)) return { error: 'fair_value_high must be a number above 0' };
+    if (!(o.fair_value_low < o.fair_value_high)) return { error: 'fair_value_low must be below fair_value_high' };
+    /* the midpoint the bar and the track record use must sit inside the range the card prints */
+    if (!(o.fair_value >= o.fair_value_low && o.fair_value <= o.fair_value_high)) return { error: 'fair_value must lie inside the fair value range' };
+  }
+  if (o.thesis != null && str(o.thesis) !== '' && str(o.thesis).length > 240) return { error: 'thesis must be 240 characters or fewer' };
+  if (o.catalyst != null && str(o.catalyst) !== '' && str(o.catalyst).length > 120) return { error: 'catalyst must be 120 characters or fewer' };
+  if (o.catalyst_date != null && str(o.catalyst_date) !== '' && !isFinite(Date.parse(str(o.catalyst_date)))) return { error: 'catalyst_date must be an ISO date' };
   const files = o.files && typeof o.files === 'object' ? o.files : {};
   if (str(files.en) !== 'reviews/' + id + '.md') return { error: 'files.en must be reviews/' + id + '.md' };
   if (Object.keys(files).some(k => k !== 'en')) return { error: 'files may only carry "en"' };

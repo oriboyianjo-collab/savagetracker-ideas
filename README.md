@@ -58,6 +58,15 @@ anyway, so order is not load-bearing.
 
 ### Optional fields
 
+`fair_value_low` and `fair_value_high` (numbers, together, `low < high`, and `fair_value` must lie between them:
+`low <= fair_value <= high`) show the fair value as a range on the
+card and in the review header; the bar and the track record keep `fair_value` as the midpoint, and the gap is
+shown with its two ends. `thesis` (one sentence, up to 240 characters) is shown under the company name.
+`catalyst` (up to 120 characters) with `catalyst_date` (an ISO date) adds one line: "Catalyst: <text> · <date>".
+All of them are optional; a review without them renders exactly as before. Reviews may also contain standard
+markdown tables in their sections (`| a | b |` with a `|---|` separator row): the app renders them as a compact
+table that scrolls sideways, and the PDF prints the same rows.
+
 | Field | Type | Rules |
 | --- | --- | --- |
 | `exchange` | string | e.g. `NYSE`, `NASDAQ`. Shown next to the ticker on the review screen. Empty string if unknown. |

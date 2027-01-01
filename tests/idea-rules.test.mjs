@@ -63,6 +63,31 @@ const row = (over = {}) => Object.assign({ id: '2027-01-01-TST', type: 'new', en
   console.log('PASS not_disclosed and the three legacy holdings values validate');
 }
 
+// 2a2. v523: the optional fields are accepted when well formed and rejected when not
+{
+  const ok = validateRow(row({ entry_json: JSON.stringify(entry({ fair_value: 120, fair_value_low: 110, fair_value_high: 130, thesis: 'One sentence.', catalyst: 'Q4 results', catalyst_date: '2027-02-05' })) }));
+  assert.equal(ok.ok, true, ok.reason);
+  assert.equal(ok.entry.fair_value_low, 110);
+  assert.equal(ok.entry.catalyst_date, '2027-02-05');
+  const bad = (patch, why, re) => { const v = validateRow(row({ entry_json: JSON.stringify(entry(patch)) })); assert.equal(v.ok, false, why); assert.match(v.reason, re); };
+  bad({ fair_value_low: 110 }, 'low without high', /together/);
+  bad({ fair_value_low: 130, fair_value_high: 110 }, 'reversed range', /below/);
+  bad({ fair_value_low: '110', fair_value_high: 130 }, 'string range', /number above 0/);
+  /* v523: fair_value is the midpoint the bar and the track record use, so it must sit inside the range */
+  bad({ fair_value: 140, fair_value_low: 110, fair_value_high: 130 }, 'fair value above the range', /fair_value must lie inside the fair value range/);
+  bad({ fair_value: 100, fair_value_low: 110, fair_value_high: 130 }, 'fair value below the range', /fair_value must lie inside the fair value range/);
+  const edges = validateRow(row({ entry_json: JSON.stringify(entry({ fair_value: 130, fair_value_low: 110, fair_value_high: 130 })) }));
+  assert.equal(edges.ok, true, 'the ends of the range are inside it: ' + edges.reason);
+  const lowEdge = validateRow(row({ entry_json: JSON.stringify(entry({ fair_value: 110, fair_value_low: 110, fair_value_high: 130 })) }));
+  assert.equal(lowEdge.ok, true, 'low end inclusive: ' + lowEdge.reason);
+  const noRange = validateRow(row({ entry_json: JSON.stringify(entry({ fair_value: 500 })) }));
+  assert.equal(noRange.ok, true, 'without a range there is nothing to check: ' + noRange.reason);
+  bad({ thesis: 'x'.repeat(241) }, 'long thesis', /240/);
+  bad({ catalyst: 'x'.repeat(121) }, 'long catalyst', /120/);
+  bad({ catalyst_date: 'sometime' }, 'bad date', /ISO date/);
+  console.log('PASS the optional fields validate');
+}
+
 // 2b. position phrases are rejected, ordinary prose around the same words is not
 {
   const okText = ['as long as the margin holds', 'short interest is elevated', 'a short-term move', 'longer-term holders'];
