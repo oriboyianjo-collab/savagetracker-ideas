@@ -710,20 +710,20 @@
     "name": "UiPath",
     "exchange": "NYSE",
     "currency": "USD",
-    "published_at": "2026-12-31T00:00:00+02:00",
-    "price_at_publication": 9.13,
+    "published_at": "2026-12-31T17:30:00+02:00",
+    "price_at_publication": 9.05,
     "fair_value": 15.1,
     "method": "14.5x FY27E adj. operating income + excess cash",
-    "gap_pct": 65.4,
+    "gap_pct": 66.9,
     "confidence": "medium",
-    "horizon": "Valuation reset",
+    "horizon": "6-12 months",
     "status": "active",
-    "status_note": "",
+    "status_note": "Active. Publication price updated to official 31-12-2026 close ($9.05, +66.9% gap) with explicit SBC-burdened operating income disclosed; monitoring Q4 FY2027 earnings.",
     "status_date": "",
     "key_numbers": [
       {
         "label": "Market cap",
-        "value": "$4.84B"
+        "value": "$4.80B"
       },
       {
         "label": "Q3 FY27 ARR",
@@ -731,11 +731,11 @@
       },
       {
         "label": "FY27E adj. op. inc.",
-        "value": "$469.4M"
+        "value": "$469.4M (ex-SBC)"
       },
       {
-        "label": "Q3 adj. op. margin",
-        "value": "29%"
+        "label": "FY27E SBC-burdened op.",
+        "value": "~$268M"
       },
       {
         "label": "Cash & securities",
@@ -757,32 +757,32 @@
     "name": "monday.com",
     "exchange": "NASDAQ",
     "currency": "USD",
-    "published_at": "2026-12-31T00:00:00+02:00",
-    "price_at_publication": 66.15,
-    "fair_value": 108,
-    "method": "12.7x EV / FY26E adj. FCF + net cash",
-    "gap_pct": 63.3,
+    "published_at": "2026-12-31T16:15:00+02:00",
+    "price_at_publication": 68.05,
+    "fair_value": 106.56,
+    "method": "12.5x EV / FY26E adj. FCF (ex-SBC/restr.) + net cash",
+    "gap_pct": 56.6,
     "confidence": "medium",
-    "horizon": "Valuation reset",
+    "horizon": "6-12 months",
     "status": "active",
-    "status_note": "",
+    "status_note": "Active. Publication price updated to official 31-12-2026 close ($68.05), clean 12.5x multiple ($106.56, +56.6% gap), SBC/restructuring basis disclosed, and bear case revised (-26.4%).",
     "status_date": "",
     "key_numbers": [
       {
         "label": "Market cap",
-        "value": "$2.89B"
+        "value": "$2.98B"
       },
       {
         "label": "EV / FY26E adj. FCF",
-        "value": "7.0x"
+        "value": "7.3x (incl. leases)"
       },
       {
         "label": "Total RPO backlog",
         "value": "$946M (+27%)"
       },
       {
-        "label": "Q3 adj. op. margin",
-        "value": "24%"
+        "label": "Q3 GAAP / adj. op.",
+        "value": "8% / 24%"
       },
       {
         "label": "Cash & securities",
@@ -898,32 +898,32 @@
     "name": "NICE",
     "exchange": "NASDAQ",
     "currency": "USD",
-    "published_at": "2026-12-30T00:00:00+02:00",
-    "price_at_publication": 86.58,
-    "fair_value": 140,
-    "method": "12.5x FY26E adj. EPS (excl. Actimize)",
-    "gap_pct": 61.7,
+    "published_at": "2026-12-30T19:00:00+02:00",
+    "price_at_publication": 86.2,
+    "fair_value": 140.25,
+    "method": "12.5x FY26E adj. EPS ex-SBC (excl. Actimize)",
+    "gap_pct": 62.7,
     "confidence": "medium",
-    "horizon": "Valuation reset",
+    "horizon": "6-12 months",
     "status": "active",
-    "status_note": "",
+    "status_note": "Active. Publication price updated to official 30-12-2026 close ($86.20), fair value cleanly set at 12.5x = $140.25 (+62.7% gap), and SBC-burdened GAAP earnings disclosed.",
     "status_date": "",
     "key_numbers": [
       {
         "label": "Market cap",
-        "value": "$5.13B"
+        "value": "$5.11B"
       },
       {
         "label": "FY26E adj. P/E",
-        "value": "7.7x"
+        "value": "7.7x (ex-SBC)"
+      },
+      {
+        "label": "Ann. GAAP P/E",
+        "value": "13.5x (incl. SBC)"
       },
       {
         "label": "EV / adj. EBITDA",
         "value": "5.2x"
-      },
-      {
-        "label": "Q3 cloud revenue",
-        "value": "$622.7M (+10.6%)"
       },
       {
         "label": "AI ARR",
