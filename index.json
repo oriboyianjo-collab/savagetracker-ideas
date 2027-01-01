@@ -293,7 +293,7 @@
     "method": "13.0x ex-refund FY27E GAAP diluted EPS ($7.36)",
     "gap_pct": 31.9,
     "confidence": "medium",
-    "horizon": "Valuation & Sentiment Reset (Quarters to 1 Year)",
+    "horizon": "6-12 months",
     "status": "active",
     "status_note": "Initial publication following 40.7% drawdown from 52-week high; trading at 9.86x core ex-refund FY27E GAAP EPS and 7.43x adjusted EV to core EBIT with zero financial debt and a $4.4B share repurchase authorization.",
     "status_date": "2027-01-01",
@@ -340,9 +340,9 @@
     "method": "20.0x Adj. EV / FY26E FCF less SBC ($8.25B)",
     "gap_pct": 30.4,
     "confidence": "medium",
-    "horizon": "Valuation reset, quarters to one year",
+    "horizon": "6-12 months",
     "status": "active",
-    "status_note": "",
+    "status_note": "Active. Quantified bear case (-29.5%) and multiple sensitivity added; monitoring Q4 2026 earnings, Delivery Hero regulatory milestones, and AV partnership metrics.",
     "status_date": "",
     "key_numbers": [
       {
@@ -387,9 +387,9 @@
     "method": "15.0x FY27E FCF less SBC ($13.48/sh)",
     "gap_pct": 32.6,
     "confidence": "medium",
-    "horizon": "Valuation reset, quarters to one year",
+    "horizon": "6-12 months",
     "status": "active",
-    "status_note": "",
+    "status_note": "Active. Quantified bear case (-23.9%) and multiple sensitivity added; monitoring Q4 FY27 cRPO growth, Informatica integration, and FY28 FCF guidance.",
     "status_date": "",
     "key_numbers": [
       {
