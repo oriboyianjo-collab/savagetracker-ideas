@@ -1,5 +1,57 @@
 [
   {
+    "id": "2027-01-02-NFLX",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "exchange": "NASDAQ",
+    "currency": "USD",
+    "published_at": "2027-01-02T01:18:00+02:00",
+    "price_at_publication": 62.34,
+    "fair_value": 81,
+    "fair_value_low": 76.5,
+    "fair_value_high": 85.5,
+    "method": "19.0x 2027E operating income (after stock comp)",
+    "gap_pct": 29.9,
+    "confidence": "medium-high",
+    "horizon": "12-24 months",
+    "thesis": "Netflix trades at 17x operating profit as ad delays mask 31% operating margins.",
+    "catalyst": "Q4 2026 earnings and inaugural 2027 margin and ad revenue guidance",
+    "catalyst_date": "2027-01-21",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$256.0B"
+      },
+      {
+        "label": "Revenue growth",
+        "value": "+14.7%"
+      },
+      {
+        "label": "Operating margin",
+        "value": "31.3%"
+      },
+      {
+        "label": "Free cash flow",
+        "value": "$11.38B"
+      },
+      {
+        "label": "Net debt",
+        "value": "$9.16B"
+      },
+      {
+        "label": "Current valuation",
+        "value": "17.0x EBIT"
+      }
+    ],
+    "holdings_disclosure": "not_disclosed",
+    "files": {
+      "en": "reviews/2027-01-02-NFLX.md"
+    }
+  },
+  {
     "id": "2027-01-01-ONON",
     "ticker": "ONON",
     "name": "On Holding AG",
