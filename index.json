@@ -1,5 +1,99 @@
 [
   {
+    "id": "2027-01-01-GDDY",
+    "ticker": "GDDY",
+    "name": "GoDaddy Inc.",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-01T13:46:00Z",
+    "price_at_publication": 106.46,
+    "fair_value": 142.38,
+    "method": "13.5x EV/FY26E FCF ex-SBC",
+    "gap_pct": 33.7,
+    "confidence": "medium-high",
+    "horizon": "Quarters to 1 Year",
+    "status": "active",
+    "status_note": "Initial publication at $106.46 (Dec 31, 2026 close) against $142.38 fair value (+33.7% gap).",
+    "status_date": "2027-01-01",
+    "key_numbers": [
+      {
+        "label": "Price (31-12-2026)",
+        "value": "$106.46"
+      },
+      {
+        "label": "Fair Value",
+        "value": "$142.38"
+      },
+      {
+        "label": "FY26E FCF",
+        "value": "~$1.80B"
+      },
+      {
+        "label": "FY26E FCF ex-SBC",
+        "value": "$1.50B"
+      },
+      {
+        "label": "P / FCF ex-SBC",
+        "value": "8.8x"
+      },
+      {
+        "label": "Net Debt",
+        "value": "$2.69B"
+      }
+    ],
+    "holdings_disclosure": "unverified",
+    "files": {
+      "en": "reviews/2027-01-01-GDDY.md"
+    }
+  },
+  {
+    "id": "2027-01-01-TRU",
+    "ticker": "TRU",
+    "name": "TransUnion",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-01T14:48:00+02:00",
+    "price_at_publication": 69.76,
+    "fair_value": 88.71,
+    "method": "12.0x EV/FY26E Adjusted EBITDA",
+    "gap_pct": 27.2,
+    "confidence": "medium-high",
+    "horizon": "Valuation Reset (Quarters to 1 Year)",
+    "status": "active",
+    "status_note": "Published at $69.76 vs $88.71 fair value (+27.2% gap); monitoring Q4 2026 earnings and FY2027 outlook in February 2027.",
+    "status_date": "2027-01-01",
+    "key_numbers": [
+      {
+        "label": "Price (31-12-2026 close)",
+        "value": "$69.76"
+      },
+      {
+        "label": "Fair Value",
+        "value": "$88.71"
+      },
+      {
+        "label": "FY26E Revenue",
+        "value": "$5.13B-$5.16B (+8%-9% org CC)"
+      },
+      {
+        "label": "FY26E Adj. EBITDA",
+        "value": "$1.81B-$1.83B (35.3% margin)"
+      },
+      {
+        "label": "FY26E Adj. Diluted EPS",
+        "value": "$4.81-$4.88 (+12%-13%)"
+      },
+      {
+        "label": "Net Leverage (Q3 2026)",
+        "value": "2.5x ($4.57B net debt)"
+      }
+    ],
+    "holdings_disclosure": "unverified",
+    "files": {
+      "en": "reviews/2027-01-01-TRU.md"
+    }
+  },
+  {
     "id": "2027-01-01-NVO",
     "ticker": "NVO",
     "name": "Novo Nordisk A/S",
