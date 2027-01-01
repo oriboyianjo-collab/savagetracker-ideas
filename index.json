@@ -1,5 +1,99 @@
 [
   {
+    "id": "2027-01-01-NVO",
+    "ticker": "NVO",
+    "name": "Novo Nordisk A/S",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-01T12:15:00+02:00",
+    "price_at_publication": 39.7,
+    "fair_value": 52.55,
+    "method": "15.5x FY2026E Adjusted Diluted EPS ($3.39 / DKK 24.00)",
+    "gap_pct": 32.4,
+    "confidence": "high",
+    "horizon": "Valuation & Sentiment Reset (Quarters to 1 Year)",
+    "status": "active",
+    "status_note": "Initial publication following third consecutive FY2026 outlook raise in Q3 2026 and December 17, 2026 FDA approval of Glemway (CagriSema) ahead of January 2027 U.S. launch.",
+    "status_date": "2027-01-01",
+    "key_numbers": [
+      {
+        "label": "Total Market Cap (A+B)",
+        "value": "$176.09B"
+      },
+      {
+        "label": "FY26E Adj. EPS",
+        "value": "$3.39 (DKK 24.00)"
+      },
+      {
+        "label": "9M 2026 Adj. EBIT Margin",
+        "value": "43.0%"
+      },
+      {
+        "label": "9M 2026 Free Cash Flow",
+        "value": "$11.82B (DKK 83.8B)"
+      },
+      {
+        "label": "Q3 2026 Adj. Gross Margin",
+        "value": "82.1%"
+      },
+      {
+        "label": "Dividend Yield",
+        "value": "4.53%"
+      }
+    ],
+    "holdings_disclosure": "unverified",
+    "files": {
+      "en": "reviews/2027-01-01-NVO.md"
+    }
+  },
+  {
+    "id": "2027-01-01-ZTS",
+    "ticker": "ZTS",
+    "name": "Zoetis Inc.",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-01T11:10:00+02:00",
+    "price_at_publication": 82.14,
+    "fair_value": 107.1,
+    "method": "17.0x FY2026E Adjusted Diluted EPS ($6.30)",
+    "gap_pct": 30.4,
+    "confidence": "medium",
+    "horizon": "Valuation & Sentiment Reset (Quarters to 1 Year)",
+    "status": "active",
+    "status_note": "Initial publication following Q3 2026 EPS beat, raised FY2026 Adjusted EPS guidance ($6.25-$6.35), and Q1 2027 dividend increase.",
+    "status_date": "2027-01-01",
+    "key_numbers": [
+      {
+        "label": "Market Cap",
+        "value": "$33.37B"
+      },
+      {
+        "label": "FY26E Adj. EPS",
+        "value": "$6.25-$6.35"
+      },
+      {
+        "label": "9M 2026 Gross Margin",
+        "value": "71.7% GAAP"
+      },
+      {
+        "label": "9M 2026 FCF",
+        "value": "$1.55B"
+      },
+      {
+        "label": "Diluted Shares YoY",
+        "value": "-7.1%"
+      },
+      {
+        "label": "Dividend Yield",
+        "value": "2.68%"
+      }
+    ],
+    "holdings_disclosure": "unverified",
+    "files": {
+      "en": "reviews/2027-01-01-ZTS.md"
+    }
+  },
+  {
     "id": "2027-01-01-DECK",
     "ticker": "DECK",
     "name": "Deckers Outdoor Corporation",
