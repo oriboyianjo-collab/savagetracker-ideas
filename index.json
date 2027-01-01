@@ -1,5 +1,52 @@
 [
   {
+    "id": "2027-01-01-PODD",
+    "ticker": "PODD",
+    "name": "Insulet Corporation",
+    "exchange": "NASDAQ",
+    "currency": "USD",
+    "published_at": "2027-01-01T19:50:00+02:00",
+    "price_at_publication": 139.16,
+    "fair_value": 181.44,
+    "method": "28.0x FY2026E GAAP diluted EPS ($6.48, SBC fully deducted)",
+    "gap_pct": 30.4,
+    "confidence": "medium",
+    "horizon": "6-12 months",
+    "status": "active",
+    "status_note": "Active. Shares fell 53.6% from their 52-week high to $139.16 (21.5x FY26E GAAP EPS) while FY26 revenue guidance was raised to 21%-22% CC, Q3 GAAP operating margin expanded 590 bps to 22.5%, and a $1.0B share repurchase program is underway.",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$9.67B (diluted)"
+      },
+      {
+        "label": "FY26E revenue growth",
+        "value": "21%-22% CC (22%-23% GAAP)"
+      },
+      {
+        "label": "Q3 26 GAAP op. margin",
+        "value": "22.5% (+590 bps YoY)"
+      },
+      {
+        "label": "FY26E GAAP EPS",
+        "value": "$6.48 (SBC deducted)"
+      },
+      {
+        "label": "FY26E GAAP P/E",
+        "value": "21.5x"
+      },
+      {
+        "label": "Repurchase authorization",
+        "value": "$1.0B (~$400M Q4 26)"
+      }
+    ],
+    "holdings_disclosure": "unverified",
+    "files": {
+      "en": "reviews/2027-01-01-PODD.md"
+    }
+  },
+  {
     "id": "2027-01-01-BKNG",
     "ticker": "BKNG",
     "name": "Booking Holdings Inc.",
