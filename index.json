@@ -425,43 +425,43 @@
   {
     "id": "2027-01-01-CRM",
     "ticker": "CRM",
-    "name": "Salesforce",
+    "name": "Salesforce, Inc.",
     "exchange": "NYSE",
     "currency": "USD",
     "published_at": "2027-01-01T08:58:00+02:00",
     "price_at_publication": 152.53,
     "fair_value": 202.2,
-    "method": "15.0x FY27E FCF less SBC per share",
+    "method": "15.0x FY27E free cash flow (after stock comp)",
     "gap_pct": 32.6,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Reverted to originally published $202.20 fair value (15.0x FY27E FCF less SBC, +32.6% gap vs $152.53) anchored to same-basis 5-yr P/FCF median (26.37x); monitoring Q4 FY27 cRPO and Agentforce.",
+    "status_note": "",
     "status_date": "",
     "key_numbers": [
       {
-        "label": "Market cap (FD)",
+        "label": "Market cap",
         "value": "$123.1B"
       },
       {
-        "label": "FY27E FCF - SBC",
-        "value": "$10.88B"
+        "label": "Revenue growth",
+        "value": "+13.0%"
       },
       {
-        "label": "Q3 cRPO",
-        "value": "$33.6B (+15% CC)"
+        "label": "Operating margin",
+        "value": "22.8%"
       },
       {
-        "label": "FY27E rev. guide",
-        "value": "$46.3B (+11-12%)"
-      },
-      {
-        "label": "Non-GAAP op. margin",
-        "value": "34.3%"
+        "label": "Free cash flow",
+        "value": "$15.1B"
       },
       {
         "label": "Net debt",
-        "value": "$31.97B"
+        "value": "$32.0B"
+      },
+      {
+        "label": "Current valuation",
+        "value": "11.3x FCF"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -801,18 +801,18 @@
   {
     "id": "2026-12-31-MNDY",
     "ticker": "MNDY",
-    "name": "monday.com",
+    "name": "monday.com Ltd.",
     "exchange": "NASDAQ",
     "currency": "USD",
     "published_at": "2026-12-31T16:15:00+02:00",
     "price_at_publication": 68.05,
     "fair_value": 87.89,
-    "method": "22.0x EV / annualized GAAP op. income + cash (SBC deducted)",
+    "method": "22.0x FY26E GAAP operating income (after stock comp)",
     "gap_pct": 29.2,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Switched base case to SBC-burdened GAAP operating income (22.0x EV/GAAP EBIT + cash = $87.89, +29.2% gap vs $68.05 close) anchored to software peer benchmarks; monitoring FY27 enterprise demand.",
+    "status_note": "",
     "status_date": "",
     "key_numbers": [
       {
@@ -820,24 +820,24 @@
         "value": "$2.98B"
       },
       {
-        "label": "EV / FY26E adj. FCF",
-        "value": "7.3x (incl. leases)"
+        "label": "Revenue growth",
+        "value": "+19.0%"
       },
       {
-        "label": "Total RPO backlog",
-        "value": "$946M (+27%)"
+        "label": "Operating margin",
+        "value": "8.3%"
       },
       {
-        "label": "Q3 GAAP / adj. op.",
-        "value": "8% / 24%"
+        "label": "Free cash flow",
+        "value": "$285M"
       },
       {
-        "label": "Cash & securities",
-        "value": "$1.10B ($0 debt)"
+        "label": "Net cash",
+        "value": "$1.10B"
       },
       {
-        "label": "New repurchase plan",
-        "value": "$500M"
+        "label": "Current valuation",
+        "value": "15.0x EBIT"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -854,12 +854,12 @@
     "published_at": "2026-12-30T14:00:00+02:00",
     "price_at_publication": 45.27,
     "fair_value": 63.9,
-    "method": "9.0x FY27E Core EPS",
+    "method": "9.0x FY27E core earnings (after stock comp)",
     "gap_pct": 41.2,
     "confidence": "medium-high",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active — awaiting Q4 2026 earnings (late Jan 2027) for REBL credit trends and FY2027 buyback cadence.",
+    "status_note": "",
     "status_date": "",
     "key_numbers": [
       {
@@ -867,24 +867,24 @@
         "value": "$1.82B"
       },
       {
-        "label": "FY26E Core P/E",
-        "value": "7.6x"
+        "label": "Revenue growth",
+        "value": "+19.2%"
       },
       {
-        "label": "Q3 Core ROE",
+        "label": "Return on equity",
         "value": "34.7%"
       },
       {
-        "label": "Q3 GDV growth",
-        "value": "+23.4% ($54.3B)"
+        "label": "Capital ratio",
+        "value": "14.1%"
       },
       {
-        "label": "REBL loan book",
-        "value": "$2.43B"
+        "label": "Price / book",
+        "value": "2.7x"
       },
       {
-        "label": "Bank CET1 ratio",
-        "value": "14.11%"
+        "label": "Current valuation",
+        "value": "7.6x P/E"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -901,12 +901,12 @@
     "published_at": "2026-12-30T15:00:00+02:00",
     "price_at_publication": 36.69,
     "fair_value": 47.73,
-    "method": "11.5x FY26 GAAP diluted EPS",
+    "method": "11.5x FY26 GAAP earnings (after stock comp)",
     "gap_pct": 30.1,
     "confidence": "medium-high",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active — monitoring Q1 FY2027 tax-rate normalization toward ~24% and RJO integration synergies.",
+    "status_note": "",
     "status_date": "",
     "key_numbers": [
       {
@@ -914,24 +914,24 @@
         "value": "$4.44B"
       },
       {
-        "label": "FY26 P/E",
-        "value": "8.8x"
+        "label": "Revenue growth",
+        "value": "+43.0%"
       },
       {
-        "label": "FY26 diluted EPS",
-        "value": "$4.15 (+58%)"
+        "label": "Operating margin",
+        "value": "23.6%"
       },
       {
-        "label": "FY26 ROTE / ROE",
-        "value": "26.9% / 19.5%"
+        "label": "Free cash flow",
+        "value": "$525M"
       },
       {
-        "label": "Book value / sh",
-        "value": "$24.24 (+20%)"
+        "label": "Net cash",
+        "value": "$214M"
       },
       {
-        "label": "FY26 Adj. EBITDA",
-        "value": "$971M (+62%)"
+        "label": "Current valuation",
+        "value": "8.8x P/E"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -942,18 +942,18 @@
   {
     "id": "2026-12-30-NICE",
     "ticker": "NICE",
-    "name": "NICE",
+    "name": "NICE Ltd.",
     "exchange": "NASDAQ",
     "currency": "USD",
     "published_at": "2026-12-30T19:00:00+02:00",
     "price_at_publication": 86.2,
     "fair_value": 115.2,
-    "method": "18.0x annualized GAAP diluted EPS (SBC deducted)",
+    "method": "18.0x FY26E GAAP earnings (after stock comp)",
     "gap_pct": 33.6,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Switched base case to SBC-burdened GAAP EPS (18.0x annualized GAAP EPS of $6.40 = $115.20, +33.6% gap vs $86.20 close) anchored to 3-yr/peer benchmarks; monitoring Q4 2026 cloud growth and GAAP margin.",
+    "status_note": "",
     "status_date": "",
     "key_numbers": [
       {
@@ -961,24 +961,24 @@
         "value": "$5.11B"
       },
       {
-        "label": "FY26E adj. P/E",
-        "value": "7.7x (ex-SBC)"
+        "label": "Revenue growth",
+        "value": "+8.0%"
       },
       {
-        "label": "Ann. GAAP P/E",
-        "value": "13.5x (incl. SBC)"
+        "label": "Operating margin",
+        "value": "15.3%"
       },
       {
-        "label": "EV / adj. EBITDA",
-        "value": "5.2x"
-      },
-      {
-        "label": "AI ARR",
-        "value": "$392M (+46%)"
+        "label": "Free cash flow",
+        "value": "$311M"
       },
       {
         "label": "Net cash",
-        "value": "$350.9M ($0 debt)"
+        "value": "$351M"
+      },
+      {
+        "label": "Current valuation",
+        "value": "13.5x P/E"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -1089,12 +1089,12 @@
     "published_at": "2026-12-30T16:00:00+02:00",
     "price_at_publication": 48.22,
     "fair_value": 61.04,
-    "method": "6.5x PV-discounted 2029 peak Jemperli royalties (12% WACC)",
+    "method": "6.5x FY29E peak royalties (after stock comp)",
     "gap_pct": 26.6,
     "confidence": "medium",
     "horizon": "12-24 months",
     "status": "active",
-    "status_note": "Active — awaiting Delaware Chancery Court ruling in GSK/Tesaro dispute (Q1 2027) and H2 2027 Sagard payoff.",
+    "status_note": "",
     "status_date": "",
     "key_numbers": [
       {
@@ -1102,24 +1102,24 @@
         "value": "$1.43B"
       },
       {
-        "label": "Cash & investments",
-        "value": "$153.0M"
+        "label": "Revenue growth",
+        "value": "+29.0%"
       },
       {
-        "label": "Sagard remaining",
-        "value": "~$270M"
+        "label": "Operating margin",
+        "value": "65.7%"
       },
       {
-        "label": "Jemperli 9M26 sales",
-        "value": "$1.0B (+29%)"
+        "label": "Free cash flow",
+        "value": "$15M"
       },
       {
-        "label": "Est. peak royalties",
-        "value": ">$390M/yr"
+        "label": "Net debt",
+        "value": "$117M"
       },
       {
-        "label": "EV / peak royalty",
-        "value": "5.2x"
+        "label": "Current valuation",
+        "value": "5.2x royal."
       }
     ],
     "holdings_disclosure": "unverified",
