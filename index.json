@@ -149,37 +149,37 @@
     "published_at": "2027-01-01T15:46:00+02:00",
     "price_at_publication": 106.46,
     "fair_value": 142.38,
-    "method": "13.5x EV/FY26E FCF ex-SBC",
+    "method": "13.5x FY26E free cash flow (after stock comp)",
     "gap_pct": 33.7,
     "confidence": "medium-high",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Initial publication at $106.46 (Dec 31, 2026 close) against $142.38 fair value (+33.7% gap).",
-    "status_date": "2027-01-01",
+    "status_note": "",
+    "status_date": "",
     "key_numbers": [
       {
-        "label": "Price (31-12-2026)",
-        "value": "$106.46"
+        "label": "Market cap",
+        "value": "$13.1B"
       },
       {
-        "label": "Fair Value",
-        "value": "$142.38 (+33.7%)"
+        "label": "Revenue growth",
+        "value": "+6.0%"
       },
       {
-        "label": "FY26E FCF",
-        "value": "~$1.80B"
+        "label": "Operating margin",
+        "value": "27.0%"
       },
       {
-        "label": "FY26E FCF ex-SBC",
-        "value": "$1.50B"
+        "label": "Free cash flow",
+        "value": "$1.80B"
       },
       {
-        "label": "P / FCF ex-SBC",
-        "value": "8.8x"
-      },
-      {
-        "label": "Net Debt",
+        "label": "Net debt",
         "value": "$2.69B"
+      },
+      {
+        "label": "Current valuation",
+        "value": "8.8x FCF"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -196,37 +196,37 @@
     "published_at": "2027-01-01T14:48:00+02:00",
     "price_at_publication": 69.76,
     "fair_value": 88.71,
-    "method": "12.0x EV/FY26E Adjusted EBITDA",
+    "method": "12.0x FY26E adjusted EBITDA (before stock comp)",
     "gap_pct": 27.2,
     "confidence": "medium-high",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Published at $69.76 vs $88.71 fair value (+27.2% gap); monitoring Q4 2026 earnings and FY2027 outlook in February 2027.",
-    "status_date": "2027-01-01",
+    "status_note": "",
+    "status_date": "",
     "key_numbers": [
       {
-        "label": "Price (31-12-2026 close)",
-        "value": "$69.76"
+        "label": "Market cap",
+        "value": "$13.4B"
       },
       {
-        "label": "Fair Value",
-        "value": "$88.71 (+27.2%)"
+        "label": "Revenue growth",
+        "value": "+8.5%"
       },
       {
-        "label": "FY26E Revenue",
-        "value": "$5.13B-$5.16B (+8%-9% org CC)"
+        "label": "Operating margin",
+        "value": "35.3%"
       },
       {
-        "label": "FY26E Adj. EBITDA",
-        "value": "$1.81B-$1.83B (35.3% margin)"
+        "label": "Free cash flow",
+        "value": "$687M"
       },
       {
-        "label": "FY26E Adj. Diluted EPS",
-        "value": "$4.81-$4.88 (+12%-13%)"
+        "label": "Net debt",
+        "value": "$4.57B"
       },
       {
-        "label": "Net Leverage (Q3 2026)",
-        "value": "2.5x ($4.57B net debt)"
+        "label": "Current valuation",
+        "value": "9.9x EBITDA"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -243,37 +243,37 @@
     "published_at": "2027-01-01T12:15:00+02:00",
     "price_at_publication": 39.7,
     "fair_value": 47.46,
-    "method": "14.0x FY26E Adj. diluted EPS",
+    "method": "14.0x FY26E adjusted earnings (after stock comp)",
     "gap_pct": 19.5,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Re-tested multiple to 5-yr floor (14.0x FY26E Adj. EPS = $47.46, +19.5% gap vs $39.70) reflecting -2% to +2% FY26 CER outlook and competitive GLP-1 pressure; confidence calibrated to medium.",
-    "status_date": "2027-01-01",
+    "status_note": "",
+    "status_date": "",
     "key_numbers": [
       {
-        "label": "Total Market Cap (A+B)",
-        "value": "$176.09B"
+        "label": "Market cap",
+        "value": "$176.1B"
       },
       {
-        "label": "FY26E Adj. EPS",
-        "value": "$3.39 (DKK 24.00)"
+        "label": "Revenue growth",
+        "value": "+2.0%"
       },
       {
-        "label": "9M 2026 Adj. EBIT Margin",
+        "label": "Operating margin",
         "value": "43.0%"
       },
       {
-        "label": "9M 2026 Free Cash Flow",
-        "value": "$11.82B (DKK 83.8B)"
+        "label": "Free cash flow",
+        "value": "$11.8B"
       },
       {
-        "label": "Q3 2026 Adj. Gross Margin",
-        "value": "82.1%"
+        "label": "Net debt",
+        "value": "$14.7B"
       },
       {
-        "label": "Dividend Yield",
-        "value": "4.53%"
+        "label": "Current valuation",
+        "value": "11.7x P/E"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -290,37 +290,37 @@
     "published_at": "2027-01-01T11:10:00+02:00",
     "price_at_publication": 82.14,
     "fair_value": 107.1,
-    "method": "17.0x FY26E Adj. diluted EPS",
+    "method": "17.0x FY26E adjusted earnings (after stock comp)",
     "gap_pct": 30.4,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Reverted to originally published $107.10 fair value (17.0x FY26E Adj. EPS, +30.4% gap vs $82.14) anchored to same-basis 5-yr Forward P/E median (28.03x); monitoring Librela/Simparica and FY27 guidance.",
-    "status_date": "2027-01-01",
+    "status_note": "",
+    "status_date": "",
     "key_numbers": [
       {
-        "label": "Market Cap",
-        "value": "$33.37B"
+        "label": "Market cap",
+        "value": "$33.4B"
       },
       {
-        "label": "FY26E Adj. EPS",
-        "value": "$6.25-$6.35"
+        "label": "Revenue growth",
+        "value": "0.0%"
       },
       {
-        "label": "9M 2026 Gross Margin",
-        "value": "71.7% GAAP"
+        "label": "Operating margin",
+        "value": "37.0%"
       },
       {
-        "label": "9M 2026 FCF",
+        "label": "Free cash flow",
         "value": "$1.55B"
       },
       {
-        "label": "Diluted Shares YoY",
-        "value": "-7.1%"
+        "label": "Net debt",
+        "value": "$7.52B"
       },
       {
-        "label": "Dividend Yield",
-        "value": "2.68%"
+        "label": "Current valuation",
+        "value": "13.0x P/E"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -331,43 +331,43 @@
   {
     "id": "2027-01-01-DECK",
     "ticker": "DECK",
-    "name": "Deckers Outdoor Corporation",
+    "name": "Deckers Outdoor Corp.",
     "exchange": "NYSE",
     "currency": "USD",
     "published_at": "2027-01-01T10:25:00+02:00",
     "price_at_publication": 72.54,
     "fair_value": 95.68,
-    "method": "13.0x ex-refund FY27E GAAP diluted EPS",
+    "method": "13.0x FY27E GAAP earnings (after stock comp)",
     "gap_pct": 31.9,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Reverted to originally published $95.68 fair value (13.0x ex-refund FY27E GAAP EPS, +31.9% gap vs $72.54) anchored to same-basis 5-yr Forward P/E median (17.34x); monitoring HOKA growth and UGG margin.",
-    "status_date": "2027-01-01",
+    "status_note": "",
+    "status_date": "",
     "key_numbers": [
       {
-        "label": "Price (31-12-2026)",
-        "value": "$72.54"
+        "label": "Market cap",
+        "value": "$9.81B"
       },
       {
-        "label": "Fair Value",
-        "value": "$95.68 (+31.9%)"
+        "label": "Revenue growth",
+        "value": "+3.5%"
       },
       {
-        "label": "Adjusted EV / Core EBIT",
-        "value": "7.43x"
+        "label": "Operating margin",
+        "value": "21.5%"
       },
       {
-        "label": "Core FY27E GAAP EPS",
-        "value": "$7.36 (9.86x)"
+        "label": "Free cash flow",
+        "value": "$1.0B"
       },
       {
-        "label": "Net Cash (Ex-Leases)",
-        "value": "$0.67B ($0 debt)"
+        "label": "Net cash",
+        "value": "$670M"
       },
       {
-        "label": "Repurchase Auth.",
-        "value": "$4.4B (~45% mkt cap)"
+        "label": "Current valuation",
+        "value": "9.9x P/E"
       }
     ],
     "holdings_disclosure": "unverified",
@@ -384,37 +384,37 @@
     "published_at": "2027-01-01T09:50:00+02:00",
     "price_at_publication": 58.37,
     "fair_value": 68.05,
-    "method": "18.0x adj. EV / FY26E FCF less SBC",
+    "method": "18.0x FY26E free cash flow (after stock comp)",
     "gap_pct": 16.6,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Re-tested multiple against 2025 P/E (17.27x) to 18.0x adj. EV/FY26E FCF less SBC ($68.05, +16.6% gap vs $58.37); monitoring Q4 2026 bookings and autonomous vehicle partnership milestones.",
+    "status_note": "",
     "status_date": "",
     "key_numbers": [
       {
-        "label": "Market cap (FD)",
+        "label": "Market cap",
         "value": "$119.7B"
       },
       {
-        "label": "FY26E FCF - SBC",
-        "value": "$8.25B"
+        "label": "Revenue growth",
+        "value": "+20%"
       },
       {
-        "label": "Q3 gross bookings",
-        "value": "$59.8B (+20% CC)"
+        "label": "Operating margin",
+        "value": "3.9%"
       },
       {
-        "label": "Q3 Non-GAAP EBIT",
-        "value": "$2.30B (+38% YoY)"
+        "label": "Free cash flow",
+        "value": "$10.4B"
       },
       {
-        "label": "FY26E Non-GAAP EPS",
-        "value": "$3.37 (incl. SBC)"
-      },
-      {
-        "label": "Net debt & leases",
+        "label": "Net debt",
         "value": "$7.67B"
+      },
+      {
+        "label": "Current valuation",
+        "value": "15.6x FCF"
       }
     ],
     "holdings_disclosure": "unverified",
