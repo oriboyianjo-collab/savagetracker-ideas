@@ -15,7 +15,32 @@
     "status": "active",
     "status_note": "",
     "status_date": "",
-    "key_numbers": [],
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$84.7B"
+      },
+      {
+        "label": "Adjusted EV",
+        "value": "$87.7B"
+      },
+      {
+        "label": "EV / 27E FCF ex-SBC",
+        "value": "21.9x"
+      },
+      {
+        "label": "Q3 cRPO growth",
+        "value": "+21% CC"
+      },
+      {
+        "label": "Renewal rate",
+        "value": "98%"
+      },
+      {
+        "label": "Net debt + leases",
+        "value": "$1.5B"
+      }
+    ],
     "holdings_disclosure": "unverified",
     "files": {
       "en": "reviews/2027-01-01-NOW.md"
@@ -37,7 +62,32 @@
     "status": "active",
     "status_note": "",
     "status_date": "",
-    "key_numbers": [],
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$72.0B"
+      },
+      {
+        "label": "FY27E adj. P/E",
+        "value": "11.9x"
+      },
+      {
+        "label": "FY27E GAAP P/E",
+        "value": "13.5x"
+      },
+      {
+        "label": "TTM FCF yield",
+        "value": "12.6%"
+      },
+      {
+        "label": "Dividend yield",
+        "value": "2.0%"
+      },
+      {
+        "label": "Net debt",
+        "value": "$1.6B"
+      }
+    ],
     "holdings_disclosure": "unverified",
     "files": {
       "en": "reviews/2026-12-31-INTU.md"
