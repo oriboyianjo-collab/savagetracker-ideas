@@ -41,7 +41,7 @@
         "value": "21.5x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-PODD.md"
     }
@@ -88,7 +88,7 @@
         "value": "14.0x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-BKNG.md"
     }
@@ -135,7 +135,7 @@
         "value": "24.0x FCF"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-ADSK.md"
     }
@@ -182,7 +182,7 @@
         "value": "8.8x FCF"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-GDDY.md"
     }
@@ -229,7 +229,7 @@
         "value": "9.9x EBITDA"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-TRU.md"
     }
@@ -276,7 +276,7 @@
         "value": "11.7x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-NVO.md"
     }
@@ -323,7 +323,7 @@
         "value": "13.0x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-ZTS.md"
     }
@@ -370,7 +370,7 @@
         "value": "9.9x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-DECK.md"
     }
@@ -417,7 +417,7 @@
         "value": "15.6x FCF"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-UBER.md"
     }
@@ -464,7 +464,7 @@
         "value": "11.3x FCF"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-CRM.md"
     }
@@ -511,7 +511,7 @@
         "value": "20.9x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-RDDT.md"
     }
@@ -558,7 +558,7 @@
         "value": "21.9x FCF"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-NOW.md"
     }
@@ -605,7 +605,7 @@
         "value": "10.4x FCF"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-IT.md"
     }
@@ -652,7 +652,7 @@
         "value": "12.8x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2027-01-01-COO.md"
     }
@@ -699,7 +699,7 @@
         "value": "9.5x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2026-12-31-ADBE.md"
     }
@@ -746,7 +746,7 @@
         "value": "12.0x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2026-12-31-INTU.md"
     }
@@ -793,7 +793,7 @@
         "value": "13.4x EBIT"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2026-12-31-PATH.md"
     }
@@ -840,7 +840,7 @@
         "value": "15.0x EBIT"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2026-12-31-MNDY.md"
     }
@@ -887,7 +887,7 @@
         "value": "7.6x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2026-12-30-TBBK.md"
     }
@@ -934,7 +934,7 @@
         "value": "8.8x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2026-12-30-SNEX.md"
     }
@@ -981,7 +981,7 @@
         "value": "13.5x P/E"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2026-12-30-NICE.md"
     }
@@ -1028,7 +1028,7 @@
         "value": "2.6x EBIT"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2026-12-30-INMD.md"
     }
@@ -1075,7 +1075,7 @@
         "value": "9.2x EBITDA"
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2026-12-30-IESC.md"
     }
@@ -1122,7 +1122,7 @@
         "value": "5.2x royal."
       }
     ],
-    "holdings_disclosure": "unverified",
+    "holdings_disclosure": "not_disclosed",
     "files": {
       "en": "reviews/2026-12-30-ANAB.md"
     }
