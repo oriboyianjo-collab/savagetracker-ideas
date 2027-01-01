@@ -289,13 +289,13 @@
     "currency": "USD",
     "published_at": "2027-01-01T10:25:00+02:00",
     "price_at_publication": 72.54,
-    "fair_value": 95.68,
-    "method": "13.0x ex-refund FY27E GAAP diluted EPS ($7.36)",
-    "gap_pct": 31.9,
+    "fair_value": 106.72,
+    "method": "14.5x ex-refund FY27E GAAP diluted EPS",
+    "gap_pct": 47.1,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Initial publication following 40.7% drawdown from 52-week high; trading at 9.86x core ex-refund FY27E GAAP EPS and 7.43x adjusted EV to core EBIT with zero financial debt and a $4.4B share repurchase authorization.",
+    "status_note": "Active. Re-tested multiple against 5-yr median (17.66x) to 14.5x ex-refund FY27E GAAP EPS ($106.72, +47.1% gap vs $72.54); monitoring HOKA wholesale/DTC growth and UGG margin.",
     "status_date": "2027-01-01",
     "key_numbers": [
       {
@@ -304,7 +304,7 @@
       },
       {
         "label": "Fair Value",
-        "value": "$95.68 (+31.9%)"
+        "value": "$106.72 (+47.1%)"
       },
       {
         "label": "Adjusted EV / Core EBIT",
@@ -336,13 +336,13 @@
     "currency": "USD",
     "published_at": "2027-01-01T09:50:00+02:00",
     "price_at_publication": 58.37,
-    "fair_value": 76.1,
-    "method": "20.0x Adj. EV / FY26E FCF less SBC ($8.25B)",
-    "gap_pct": 30.4,
+    "fair_value": 68.05,
+    "method": "18.0x adj. EV / FY26E FCF less SBC",
+    "gap_pct": 16.6,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Quantified bear case (-29.5%) and multiple sensitivity added; monitoring Q4 2026 earnings, Delivery Hero regulatory milestones, and AV partnership metrics.",
+    "status_note": "Active. Re-tested multiple against 2025 P/E (17.27x) to 18.0x adj. EV/FY26E FCF less SBC ($68.05, +16.6% gap vs $58.37); monitoring Q4 2026 bookings and autonomous vehicle partnership milestones.",
     "status_date": "",
     "key_numbers": [
       {
@@ -383,13 +383,13 @@
     "currency": "USD",
     "published_at": "2027-01-01T08:58:00+02:00",
     "price_at_publication": 152.53,
-    "fair_value": 202.2,
-    "method": "15.0x FY27E FCF less SBC ($13.48/sh)",
-    "gap_pct": 32.6,
+    "fair_value": 222.42,
+    "method": "16.5x FY27E FCF less SBC per share",
+    "gap_pct": 45.8,
     "confidence": "medium",
     "horizon": "6-12 months",
     "status": "active",
-    "status_note": "Active. Quantified bear case (-23.9%) and multiple sensitivity added; monitoring Q4 FY27 cRPO growth, Informatica integration, and FY28 FCF guidance.",
+    "status_note": "Active. Re-tested multiple against peer avg (16.9x) to 16.5x FY27E FCF less SBC ($222.42, +45.8% gap vs $152.53); monitoring Q4 FY27 cRPO growth and Agentforce adoption.",
     "status_date": "",
     "key_numbers": [
       {
