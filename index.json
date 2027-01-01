@@ -1,5 +1,52 @@
 [
   {
+    "id": "2027-01-01-CRM",
+    "ticker": "CRM",
+    "name": "Salesforce",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-01T08:58:00+02:00",
+    "price_at_publication": 152.53,
+    "fair_value": 202.2,
+    "method": "15.0x FY27E FCF less SBC ($13.48/sh)",
+    "gap_pct": 32.6,
+    "confidence": "medium",
+    "horizon": "Valuation reset, quarters to one year",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap (FD)",
+        "value": "$123.1B"
+      },
+      {
+        "label": "FY27E FCF - SBC",
+        "value": "$10.88B"
+      },
+      {
+        "label": "Q3 cRPO",
+        "value": "$33.6B (+15% CC)"
+      },
+      {
+        "label": "FY27E rev. guide",
+        "value": "$46.3B (+11-12%)"
+      },
+      {
+        "label": "Non-GAAP op. margin",
+        "value": "34.3%"
+      },
+      {
+        "label": "Net debt",
+        "value": "$31.97B"
+      }
+    ],
+    "holdings_disclosure": "unverified",
+    "files": {
+      "en": "reviews/2027-01-01-CRM.md"
+    }
+  },
+  {
     "id": "2027-01-01-RDDT",
     "ticker": "RDDT",
     "name": "Reddit",
