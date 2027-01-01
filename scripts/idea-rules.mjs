@@ -7,7 +7,9 @@
 
 export const CONFIDENCE = ['low', 'medium', 'medium-high', 'high'];
 export const STATUS = ['active', 'invalidated', 'closed'];
-export const HOLDINGS = ['held', 'not_held', 'unverified'];
+/* v521: new reviews carry not_disclosed; the app then shows one identical generic sentence.
+   held / not_held / unverified stay accepted so the existing archive keeps validating. */
+export const HOLDINGS = ['held', 'not_held', 'unverified', 'not_disclosed'];
 export const MAX_KEY_NUMBERS = 6;
 
 const HEBREW = /[\u0590-\u05FF]/;

@@ -35,6 +35,7 @@ const row = (over = {}) => Object.assign({ id: '2027-01-01-TST', type: 'new', en
   assert.match(bad({ type: 'update' }, 'unknown type'), /type must be/);
   assert.match(bad({ entry_json: '{oops' }, 'broken JSON'), /not valid JSON/);
   assert.match(bad({ entry_json: JSON.stringify(entry({ confidence: 'certain' })) }, 'bad confidence'), /confidence/);
+  assert.match(bad({ entry_json: JSON.stringify(entry({ holdings_disclosure: 'maybe' })) }, 'bad holdings'), /holdings_disclosure/);
   assert.match(bad({ entry_json: JSON.stringify(entry({ gap_pct: '35' })) }, 'string gap'), /gap_pct/);
   assert.match(bad({ entry_json: JSON.stringify(entry({ price_at_publication: 0 })) }, 'zero price'), /price_at_publication/);
   assert.match(bad({ entry_json: JSON.stringify(entry({ files: { en: 'reviews/other.md' } })) }, 'wrong file path'), /files\.en/);
@@ -50,6 +51,16 @@ const row = (over = {}) => Object.assign({ id: '2027-01-01-TST', type: 'new', en
   const statusRow = validateRow({ id: '2026-12-31-GONE', type: 'status', entry_json: JSON.stringify(entry({ id: '2026-12-31-GONE', status: 'invalidated', files: { en: 'reviews/2026-12-31-GONE.md' } })), review_md: '' });
   assert.equal(statusRow.ok, true, 'a status row needs no review text');
   console.log('PASS every reject reason fires');
+}
+
+// 2a. v521: not_disclosed validates, the three legacy values still validate
+{
+  for (const v of ['not_disclosed', 'held', 'not_held', 'unverified']) {
+    const r = validateRow(row({ entry_json: JSON.stringify(entry({ holdings_disclosure: v })) }));
+    assert.equal(r.ok, true, v + ' must validate: ' + r.reason);
+    assert.equal(r.entry.holdings_disclosure, v);
+  }
+  console.log('PASS not_disclosed and the three legacy holdings values validate');
 }
 
 // 2b. position phrases are rejected, ordinary prose around the same words is not
