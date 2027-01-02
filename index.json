@@ -1,5 +1,57 @@
 [
   {
+    "id": "2027-01-02-FIVE",
+    "ticker": "FIVE",
+    "name": "Five Below, Inc.",
+    "exchange": "NASDAQ",
+    "currency": "USD",
+    "published_at": "2027-01-02T12:18:00+02:00",
+    "price_at_publication": 165.07,
+    "fair_value": 216,
+    "fair_value_low": 193,
+    "fair_value_high": 238,
+    "method": "19x FY2027 earnings (after stock comp)",
+    "gap_pct": 30.9,
+    "confidence": "medium",
+    "horizon": "12-24 months",
+    "thesis": "Value retailer with 15.9% comps and zero debt priced at 15x after a 37% drop.",
+    "catalyst": "Q4 and FY2026 earnings release and inaugural FY2027 guidance",
+    "catalyst_date": "2027-03-17",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$8.81B"
+      },
+      {
+        "label": "Revenue growth",
+        "value": "+26.0%"
+      },
+      {
+        "label": "Operating margin",
+        "value": "9.3%"
+      },
+      {
+        "label": "Free cash flow",
+        "value": "$649M"
+      },
+      {
+        "label": "Net cash",
+        "value": "$699M"
+      },
+      {
+        "label": "Current valuation",
+        "value": "15.2x fwd"
+      }
+    ],
+    "holdings_disclosure": "not_disclosed",
+    "files": {
+      "en": "reviews/2027-01-02-FIVE.md"
+    }
+  },
+  {
     "id": "2027-01-02-BURL",
     "ticker": "BURL",
     "name": "Burlington Stores, Inc.",
