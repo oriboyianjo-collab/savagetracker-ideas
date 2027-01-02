@@ -1,5 +1,57 @@
 [
   {
+    "id": "2027-01-02-UNH",
+    "ticker": "UNH",
+    "name": "UnitedHealth Group Incorporated",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-02T10:25:00+02:00",
+    "price_at_publication": 350.1,
+    "fair_value": 446,
+    "fair_value_low": 424,
+    "fair_value_high": 468,
+    "method": "20x 2027 GAAP EPS (after stock comp)",
+    "gap_pct": 27.4,
+    "confidence": "medium",
+    "horizon": "12-24 months",
+    "thesis": "UnitedHealth guided 2027 GAAP EPS above $22.30 as margins recover; shares price distress.",
+    "catalyst": "Q4 and full-year 2026 earnings release and 2027 margin update",
+    "catalyst_date": "2027-01-15",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$313.7B"
+      },
+      {
+        "label": "Revenue growth",
+        "value": "+3.3%"
+      },
+      {
+        "label": "Operating margin",
+        "value": "5.3%"
+      },
+      {
+        "label": "Free cash flow",
+        "value": "$22.8B"
+      },
+      {
+        "label": "Net debt",
+        "value": "$45.8B"
+      },
+      {
+        "label": "Current valuation",
+        "value": "20.0x P/E"
+      }
+    ],
+    "holdings_disclosure": "not_disclosed",
+    "files": {
+      "en": "reviews/2027-01-02-UNH.md"
+    }
+  },
+  {
     "id": "2027-01-02-XYL",
     "ticker": "XYL",
     "name": "Xylem Inc.",
