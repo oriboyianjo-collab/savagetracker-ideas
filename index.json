@@ -1,5 +1,57 @@
 [
   {
+    "id": "2027-01-02-GGG",
+    "ticker": "GGG",
+    "name": "Graco Inc.",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-02T05:32:00+02:00",
+    "price_at_publication": 69.3,
+    "fair_value": 90,
+    "fair_value_low": 86,
+    "fair_value_high": 94,
+    "method": "22.0x 2027E operating income (after stock comp)",
+    "gap_pct": 29.9,
+    "confidence": "medium-high",
+    "horizon": "12-24 months",
+    "thesis": "Graco trades 25% below peers after a one-off profit dip while retiring 9% of shares",
+    "catalyst": "Q4 2026 earnings release and inaugural 2027 outlook with full-quarter Valco Melton results",
+    "catalyst_date": "2027-01-25",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$11.1B"
+      },
+      {
+        "label": "Revenue growth",
+        "value": "+5.4%"
+      },
+      {
+        "label": "Operating margin",
+        "value": "26.8%"
+      },
+      {
+        "label": "Free cash flow",
+        "value": "$600M"
+      },
+      {
+        "label": "Net debt",
+        "value": "$25M"
+      },
+      {
+        "label": "Current valuation",
+        "value": "17.8x"
+      }
+    ],
+    "holdings_disclosure": "not_disclosed",
+    "files": {
+      "en": "reviews/2027-01-02-GGG.md"
+    }
+  },
+  {
     "id": "2027-01-02-POOL",
     "ticker": "POOL",
     "name": "Pool Corporation",
