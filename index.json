@@ -1,5 +1,57 @@
 [
   {
+    "id": "2027-01-02-LII",
+    "ticker": "LII",
+    "name": "Lennox International Inc.",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-02T07:44:00+02:00",
+    "price_at_publication": 332.64,
+    "fair_value": 424,
+    "fair_value_low": 393,
+    "fair_value_high": 455,
+    "method": "15.5x 2027E operating income (after stock comp)",
+    "gap_pct": 27.5,
+    "confidence": "medium",
+    "horizon": "12-24 months",
+    "thesis": "Lennox trades at a five-year trough as residential weakness masks 28% commercial growth.",
+    "catalyst": "Q4 2026 earnings and inaugural 2027 operating guidance",
+    "catalyst_date": "2027-02-02",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$11.4B"
+      },
+      {
+        "label": "Revenue growth",
+        "value": "+4.9%"
+      },
+      {
+        "label": "Operating margin",
+        "value": "18.8%"
+      },
+      {
+        "label": "Free cash flow",
+        "value": "$836M"
+      },
+      {
+        "label": "Net debt",
+        "value": "$2.04B"
+      },
+      {
+        "label": "Current valuation",
+        "value": "13.2x EBIT"
+      }
+    ],
+    "holdings_disclosure": "not_disclosed",
+    "files": {
+      "en": "reviews/2027-01-02-LII.md"
+    }
+  },
+  {
     "id": "2027-01-02-OTIS",
     "ticker": "OTIS",
     "name": "Otis Worldwide Corporation",
