@@ -1,5 +1,57 @@
 [
   {
+    "id": "2027-01-02-POOL",
+    "ticker": "POOL",
+    "name": "Pool Corporation",
+    "exchange": "NASDAQ",
+    "currency": "USD",
+    "published_at": "2027-01-02T02:20:00+02:00",
+    "price_at_publication": 193.12,
+    "fair_value": 252,
+    "fair_value_low": 235,
+    "fair_value_high": 269,
+    "method": "17x 2027E operating income (after stock comp)",
+    "gap_pct": 30.5,
+    "confidence": "medium",
+    "horizon": "12-24 months",
+    "thesis": "Pool Corporation's recurring maintenance base is priced as a cyclical slump.",
+    "catalyst": "Q4 2026 earnings, inaugural 2027 guidance with Team Horner, and 1H 2027 Investor Day",
+    "catalyst_date": "2027-02",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$6.9B"
+      },
+      {
+        "label": "Revenue growth",
+        "value": "+2.9%"
+      },
+      {
+        "label": "Operating margin",
+        "value": "10.5%"
+      },
+      {
+        "label": "Free cash flow",
+        "value": "$442M"
+      },
+      {
+        "label": "Net debt",
+        "value": "$1.41B"
+      },
+      {
+        "label": "Current valuation",
+        "value": "14.5x"
+      }
+    ],
+    "holdings_disclosure": "not_disclosed",
+    "files": {
+      "en": "reviews/2027-01-02-POOL.md"
+    }
+  },
+  {
     "id": "2027-01-02-NFLX",
     "ticker": "NFLX",
     "name": "Netflix, Inc.",
