@@ -1,5 +1,57 @@
 [
   {
+    "id": "2027-01-02-XYL",
+    "ticker": "XYL",
+    "name": "Xylem Inc.",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-02T08:35:00+02:00",
+    "price_at_publication": 95.29,
+    "fair_value": 121,
+    "fair_value_low": 111,
+    "fair_value_high": 130,
+    "method": "21.0x FY2027E operating income (after stock comp)",
+    "gap_pct": 27,
+    "confidence": "medium",
+    "horizon": "12-24 months",
+    "thesis": "Xylem's 35% drop ignores 13% backlog growth, 17% profit gains, and a $1.5B repurchase",
+    "catalyst": "Q4 2026 earnings and FY 2027 guidance on new 3-segment structure, divestitures, and repurchase pace",
+    "catalyst_date": "2027-02-09",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$21.85 billion"
+      },
+      {
+        "label": "Revenue growth",
+        "value": "+0.4%"
+      },
+      {
+        "label": "Operating margin",
+        "value": "15.1%"
+      },
+      {
+        "label": "Free cash flow",
+        "value": "$921 million"
+      },
+      {
+        "label": "Net debt",
+        "value": "$2.32 billion"
+      },
+      {
+        "label": "Current valuation",
+        "value": "17.6x operating income"
+      }
+    ],
+    "holdings_disclosure": "not_disclosed",
+    "files": {
+      "en": "reviews/2027-01-02-XYL.md"
+    }
+  },
+  {
     "id": "2027-01-02-LII",
     "ticker": "LII",
     "name": "Lennox International Inc.",
