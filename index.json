@@ -5,7 +5,7 @@
     "name": "Xylem Inc.",
     "exchange": "NYSE",
     "currency": "USD",
-    "published_at": "2027-01-02T08:35:00+02:00",
+    "published_at": "2027-01-02T08:37:00+02:00",
     "price_at_publication": 95.29,
     "fair_value": 121,
     "fair_value_low": 111,
@@ -23,7 +23,7 @@
     "key_numbers": [
       {
         "label": "Market cap",
-        "value": "$21.85 billion"
+        "value": "$21.85B"
       },
       {
         "label": "Revenue growth",
@@ -35,15 +35,15 @@
       },
       {
         "label": "Free cash flow",
-        "value": "$921 million"
+        "value": "$921M"
       },
       {
         "label": "Net debt",
-        "value": "$2.32 billion"
+        "value": "$2.32B"
       },
       {
         "label": "Current valuation",
-        "value": "17.6x operating income"
+        "value": "17.6x EBIT"
       }
     ],
     "holdings_disclosure": "not_disclosed",
