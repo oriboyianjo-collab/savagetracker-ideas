@@ -1,5 +1,57 @@
 [
   {
+    "id": "2027-01-02-OTIS",
+    "ticker": "OTIS",
+    "name": "Otis Worldwide Corporation",
+    "exchange": "NYSE",
+    "currency": "USD",
+    "published_at": "2027-01-02T06:54:00+02:00",
+    "price_at_publication": 68.74,
+    "fair_value": 89.5,
+    "fair_value_low": 84.5,
+    "fair_value_high": 94.5,
+    "method": "17.25x 2027E operating income (after stock comp)",
+    "gap_pct": 30.2,
+    "confidence": "medium",
+    "horizon": "12-24 months",
+    "thesis": "Otis Service generates 94% of profit at 14.7x operating income vs 18.7x history",
+    "catalyst": "Q4 2026 earnings and 2027 operating profit guidance",
+    "catalyst_date": "2027-01-27",
+    "status": "active",
+    "status_note": "",
+    "status_date": "",
+    "key_numbers": [
+      {
+        "label": "Market cap",
+        "value": "$26.2B"
+      },
+      {
+        "label": "Revenue growth",
+        "value": "+5.8%"
+      },
+      {
+        "label": "Operating margin",
+        "value": "15.3%"
+      },
+      {
+        "label": "Free cash flow",
+        "value": "$1.67B"
+      },
+      {
+        "label": "Net debt",
+        "value": "$7.83B"
+      },
+      {
+        "label": "Current valuation",
+        "value": "14.7x"
+      }
+    ],
+    "holdings_disclosure": "not_disclosed",
+    "files": {
+      "en": "reviews/2027-01-02-OTIS.md"
+    }
+  },
+  {
     "id": "2027-01-02-GGG",
     "ticker": "GGG",
     "name": "Graco Inc.",
